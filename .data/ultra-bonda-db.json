@@ -1,0 +1,3505 @@
+{
+  "users": [
+    {
+      "id": "usr_manager",
+      "name": "Mubarek Kemal",
+      "phone": "+251911000001",
+      "email": "manager@ultrabonda.et",
+      "passwordHash": "$2a$08$94RosFL9Q8oDP8TKEu3dC.wZD5zwLNrBPnTySE4fuMp0htx1Gbfq.",
+      "role": "MANAGER",
+      "branchId": "br_megenagna"
+    },
+    {
+      "id": "usr_studio",
+      "name": "Selamawit Tadesse",
+      "phone": "+251911000002",
+      "email": "studio@ultrabonda.et",
+      "passwordHash": "$2a$08$94RosFL9Q8oDP8TKEu3dC.wZD5zwLNrBPnTySE4fuMp0htx1Gbfq.",
+      "role": "STUDIO_STAFF",
+      "branchId": "br_megenagna"
+    },
+    {
+      "id": "usr_branch",
+      "name": "Dawit Bekele",
+      "phone": "+251911000003",
+      "email": "branch@ultrabonda.et",
+      "passwordHash": "$2a$08$94RosFL9Q8oDP8TKEu3dC.wZD5zwLNrBPnTySE4fuMp0htx1Gbfq.",
+      "role": "BRANCH_STAFF",
+      "branchId": "br_piassa"
+    },
+    {
+      "id": "usr_delivery",
+      "name": "Yonas Alemu",
+      "phone": "+251911000004",
+      "email": "delivery@ultrabonda.et",
+      "passwordHash": "$2a$08$94RosFL9Q8oDP8TKEu3dC.wZD5zwLNrBPnTySE4fuMp0htx1Gbfq.",
+      "role": "DELIVERY_STAFF",
+      "branchId": "br_megenagna"
+    }
+  ],
+  "branches": [
+    {
+      "id": "br_megenagna",
+      "slug": "megenagna",
+      "nameEn": "Megenagna Boutique",
+      "nameAm": "መገናኛ ቅርንጫፍ",
+      "addressEn": "Metebaber Building, 2nd floor, Addis Ababa",
+      "addressAm": "መተባበር ሕንፃ፣ 2ኛ ፎቅ፣ አዲስ አበባ",
+      "phone": "+251 11 667 2401",
+      "hoursEn": "Mon–Sun · 9:00 AM – 8:30 PM",
+      "hoursAm": "ሰኞ–እሁድ · 3:00 ጠዋት – 2:30 ማታ",
+      "latitude": null,
+      "longitude": null,
+      "verified": false
+    },
+    {
+      "id": "br_piassa",
+      "slug": "piassa",
+      "nameEn": "Piassa Boutique",
+      "nameAm": "ፒያሳ ቅርንጫፍ",
+      "addressEn": "Shopping Center, 3rd floor, Addis Ababa",
+      "addressAm": "ሾፒንግ ሴንተር፣ 3ኛ ፎቅ፣ አዲስ አበባ",
+      "phone": "+251 11 155 8832",
+      "hoursEn": "Mon–Sun · 9:30 AM – 8:00 PM",
+      "hoursAm": "ሰኞ–እሁድ · 3:30 ጠዋት – 2:00 ማታ",
+      "latitude": null,
+      "longitude": null,
+      "verified": false
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat_bottoms",
+      "slug": "bottoms",
+      "nameEn": "Bottoms",
+      "nameAm": "ሱሪዎች"
+    },
+    {
+      "id": "cat_shirts",
+      "slug": "shirts",
+      "nameEn": "Shirts",
+      "nameAm": "ሸሚዞች"
+    },
+    {
+      "id": "cat_outerwear",
+      "slug": "outerwear",
+      "nameEn": "Outerwear",
+      "nameAm": "ጃኬቶች"
+    },
+    {
+      "id": "cat_essentials",
+      "slug": "essentials",
+      "nameEn": "Essentials",
+      "nameAm": "መሰረታዊ"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod_brown_joggers",
+      "slug": "tailored-brown-fleece-joggers",
+      "categoryId": "cat_bottoms",
+      "nameEn": "Tailored Brown Fleece Joggers",
+      "nameAm": "ቡናማ የጥራት ጆገር ሱሪ",
+      "descriptionEn": "Minimalist espresso brown joggers with a clean tapered leg, cream drawstring waist, ribbed ankle cuffs, and rear welt pocket. Photographed front and back in the Ultra Bonda studio.",
+      "descriptionAm": "ዘመናዊና ምቹ ቡናማ ጆገር ሱሪ፣ ክሬም ገመድ ያለው ወገብና የኋላ ኪስ። በአልትራ ቦንዳ ስቱዲዮ ከፊትና ከጀርባ የተነሳ።",
+      "fabric": null,
+      "brand": "Ultra Bonda (Sample)",
+      "measurements": "Staff to confirm exact inseam & waist chart",
+      "careNotes": "Staff to enter care label instructions",
+      "priceEtb": "3450.00",
+      "compareAtEtb": "4100.00",
+      "status": "PUBLISHED",
+      "featured": true,
+      "isNewArrival": true,
+      "isDemoData": true,
+      "hasApproved3D": true,
+      "createdAt": "2026-12-21T08:46:39.928Z",
+      "updatedAt": "2026-12-21T08:46:39.928Z"
+    },
+    {
+      "id": "prod_green_shirt",
+      "slug": "sage-green-striped-shirt",
+      "categoryId": "cat_shirts",
+      "nameEn": "Sage Green Striped Button-Up Shirt",
+      "nameAm": "አረንጓዴ መስመር ያለው ሸሚዝ",
+      "descriptionEn": "Crisp vertical sage green and ivory cream striped button-up shirt with tailored collar, matte cream buttons, and structured back yoke with center box pleat.",
+      "descriptionAm": "ቀጥ ያለ አረንጓዴና ክሬም መስመር ያለው ሸሚዝ፣ ንጹህ አንገትጌና ክሬም ቁልፎች። በስቱዲዮ ከፊትና ከጀርባ የተነሳ።",
+      "fabric": null,
+      "brand": "Ultra Bonda (Sample)",
+      "measurements": "Staff to confirm chest & sleeve measurements",
+      "careNotes": "Staff to enter care label instructions",
+      "priceEtb": "2850.00",
+      "compareAtEtb": "3300.00",
+      "status": "PUBLISHED",
+      "featured": true,
+      "isNewArrival": true,
+      "isDemoData": true,
+      "hasApproved3D": true,
+      "createdAt": "2026-12-21T08:46:39.928Z",
+      "updatedAt": "2026-12-21T08:46:39.928Z"
+    },
+    {
+      "id": "prod_tg_c06d6266309e",
+      "slug": "tg-ultrabondaa-16896",
+      "categoryId": "cat_essentials",
+      "nameEn": "Ultra Bonda Drop #16896",
+      "nameAm": "Ultra Bonda Drop #16896",
+      "descriptionEn": "Imported from @Ultrabondaa Telegram post #16896. Review price, sizes, and fabric details in Staff Studio.",
+      "descriptionAm": "ከ @Ultrabondaa ቴሌግራም ቻናል የመጣ ምርት (#16896)። እባክዎ ዋጋና ዝርዝር ያረጋግጡ።",
+      "fabric": null,
+      "brand": "Ultra Bonda (@Ultrabondaa)",
+      "measurements": null,
+      "careNotes": "Price is placeholder — verify from https://t.me/Ultrabondaa/16896",
+      "priceEtb": "2500.00",
+      "compareAtEtb": null,
+      "status": "PUBLISHED",
+      "featured": true,
+      "isNewArrival": true,
+      "isDemoData": true,
+      "hasApproved3D": true,
+      "createdAt": "2025-06-20T09:35:47+00:00",
+      "updatedAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "prod_tg_df37d47bfc38",
+      "slug": "tg-ultrabondaa-16886",
+      "categoryId": "cat_essentials",
+      "nameEn": "Ultra Bonda Drop #16886",
+      "nameAm": "Ultra Bonda Drop #16886",
+      "descriptionEn": "Imported from @Ultrabondaa Telegram post #16886. Review price, sizes, and fabric details in Staff Studio.",
+      "descriptionAm": "ከ @Ultrabondaa ቴሌግራም ቻናል የመጣ ምርት (#16886)። እባክዎ ዋጋና ዝርዝር ያረጋግጡ።",
+      "fabric": null,
+      "brand": "Ultra Bonda (@Ultrabondaa)",
+      "measurements": null,
+      "careNotes": "Price is placeholder — verify from https://t.me/Ultrabondaa/16886",
+      "priceEtb": "2500.00",
+      "compareAtEtb": null,
+      "status": "PUBLISHED",
+      "featured": true,
+      "isNewArrival": true,
+      "isDemoData": true,
+      "hasApproved3D": true,
+      "createdAt": "2025-06-20T09:35:46+00:00",
+      "updatedAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "prod_tg_c64c98dce419",
+      "slug": "tg-ultrabondaa-16876",
+      "categoryId": "cat_essentials",
+      "nameEn": "Ultra Bonda Drop #16876",
+      "nameAm": "Ultra Bonda Drop #16876",
+      "descriptionEn": "Imported from @Ultrabondaa Telegram post #16876. Review price, sizes, and fabric details in Staff Studio.",
+      "descriptionAm": "ከ @Ultrabondaa ቴሌግራም ቻናል የመጣ ምርት (#16876)። እባክዎ ዋጋና ዝርዝር ያረጋግጡ።",
+      "fabric": null,
+      "brand": "Ultra Bonda (@Ultrabondaa)",
+      "measurements": null,
+      "careNotes": "Price is placeholder — verify from https://t.me/Ultrabondaa/16876",
+      "priceEtb": "2500.00",
+      "compareAtEtb": null,
+      "status": "PUBLISHED",
+      "featured": true,
+      "isNewArrival": true,
+      "isDemoData": true,
+      "hasApproved3D": true,
+      "createdAt": "2025-06-20T09:35:46+00:00",
+      "updatedAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "prod_tg_9466934248d5",
+      "slug": "tg-ultrabondaa-16874",
+      "categoryId": "cat_essentials",
+      "nameEn": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; XL",
+      "nameAm": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; XL",
+      "descriptionEn": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; XL\nprice :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1500\nLocation:  መገናኛ\nInbox :&nbsp;&nbsp; @Nagayta",
+      "descriptionAm": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; XL\nprice :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1500\nLocation:  መገናኛ\nInbox :&nbsp;&nbsp; @Nagayta",
+      "fabric": null,
+      "brand": "Ultra Bonda (@Ultrabondaa)",
+      "measurements": null,
+      "careNotes": "Price is placeholder — verify from https://t.me/Ultrabondaa/16874",
+      "priceEtb": "2500.00",
+      "compareAtEtb": null,
+      "status": "PUBLISHED",
+      "featured": true,
+      "isNewArrival": true,
+      "isDemoData": true,
+      "hasApproved3D": true,
+      "createdAt": "2025-06-19T07:25:44+00:00",
+      "updatedAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "prod_tg_58b8e05ef3e6",
+      "slug": "tg-ultrabondaa-16872",
+      "categoryId": "cat_essentials",
+      "nameEn": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L",
+      "nameAm": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L",
+      "descriptionEn": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L\nprice :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1700\nLocation:  መገናኛ\nInbox :&nbsp;&nbsp; @Nagayta\n\n❌Soldout/ተሽጧል",
+      "descriptionAm": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L\nprice :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1700\nLocation:  መገናኛ\nInbox :&nbsp;&nbsp; @Nagayta\n\n❌Soldout/ተሽጧል",
+      "fabric": null,
+      "brand": "Ultra Bonda (@Ultrabondaa)",
+      "measurements": null,
+      "careNotes": "Price is placeholder — verify from https://t.me/Ultrabondaa/16872",
+      "priceEtb": "2500.00",
+      "compareAtEtb": null,
+      "status": "PUBLISHED",
+      "featured": false,
+      "isNewArrival": true,
+      "isDemoData": true,
+      "hasApproved3D": true,
+      "createdAt": "2025-06-19T07:25:43+00:00",
+      "updatedAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "prod_tg_6634108ebca9",
+      "slug": "tg-ultrabondaa-16871",
+      "categoryId": "cat_essentials",
+      "nameEn": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L",
+      "nameAm": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L",
+      "descriptionEn": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L\nprice :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1600\nLocation:  መገናኛ\nInbox :&nbsp;&nbsp; @Nagayta\n\n❌Soldout/ተሽጧል",
+      "descriptionAm": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L\nprice :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1600\nLocation:  መገናኛ\nInbox :&nbsp;&nbsp; @Nagayta\n\n❌Soldout/ተሽጧል",
+      "fabric": null,
+      "brand": "Ultra Bonda (@Ultrabondaa)",
+      "measurements": null,
+      "careNotes": "Price is placeholder — verify from https://t.me/Ultrabondaa/16871",
+      "priceEtb": "2500.00",
+      "compareAtEtb": null,
+      "status": "PUBLISHED",
+      "featured": false,
+      "isNewArrival": true,
+      "isDemoData": true,
+      "hasApproved3D": false,
+      "createdAt": "2025-06-19T07:25:43+00:00",
+      "updatedAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "prod_tg_515cf643b5e8",
+      "slug": "tg-ultrabondaa-16870",
+      "categoryId": "cat_essentials",
+      "nameEn": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; XL",
+      "nameAm": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; XL",
+      "descriptionEn": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; XL\nprice :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1200\nLocation:  መገናኛ\nInbox :&nbsp;&nbsp; @Nagayta",
+      "descriptionAm": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; XL\nprice :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1200\nLocation:  መገናኛ\nInbox :&nbsp;&nbsp; @Nagayta",
+      "fabric": null,
+      "brand": "Ultra Bonda (@Ultrabondaa)",
+      "measurements": null,
+      "careNotes": "Price is placeholder — verify from https://t.me/Ultrabondaa/16870",
+      "priceEtb": "2500.00",
+      "compareAtEtb": null,
+      "status": "PUBLISHED",
+      "featured": false,
+      "isNewArrival": true,
+      "isDemoData": true,
+      "hasApproved3D": false,
+      "createdAt": "2025-06-19T07:25:43+00:00",
+      "updatedAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "prod_tg_30a4dd7ca81b",
+      "slug": "tg-ultrabondaa-16869",
+      "categoryId": "cat_essentials",
+      "nameEn": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; XL",
+      "nameAm": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; XL",
+      "descriptionEn": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; XL\nprice :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1400\nLocation:  መገናኛ\nInbox :&nbsp;&nbsp; @Nagayta",
+      "descriptionAm": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; XL\nprice :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1400\nLocation:  መገናኛ\nInbox :&nbsp;&nbsp; @Nagayta",
+      "fabric": null,
+      "brand": "Ultra Bonda (@Ultrabondaa)",
+      "measurements": null,
+      "careNotes": "Price is placeholder — verify from https://t.me/Ultrabondaa/16869",
+      "priceEtb": "2500.00",
+      "compareAtEtb": null,
+      "status": "PUBLISHED",
+      "featured": false,
+      "isNewArrival": true,
+      "isDemoData": true,
+      "hasApproved3D": false,
+      "createdAt": "2025-06-19T07:25:42+00:00",
+      "updatedAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "prod_tg_a92639f57ceb",
+      "slug": "tg-ultrabondaa-16868",
+      "categoryId": "cat_essentials",
+      "nameEn": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L",
+      "nameAm": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L",
+      "descriptionEn": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L\nprice :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1500\nLocation:  መገናኛ\nInbox :&nbsp;&nbsp; @Nagayta\n\n❌Soldout/ተሽጧል",
+      "descriptionAm": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L\nprice :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1500\nLocation:  መገናኛ\nInbox :&nbsp;&nbsp; @Nagayta\n\n❌Soldout/ተሽጧል",
+      "fabric": null,
+      "brand": "Ultra Bonda (@Ultrabondaa)",
+      "measurements": null,
+      "careNotes": "Price is placeholder — verify from https://t.me/Ultrabondaa/16868",
+      "priceEtb": "2500.00",
+      "compareAtEtb": null,
+      "status": "PUBLISHED",
+      "featured": false,
+      "isNewArrival": true,
+      "isDemoData": true,
+      "hasApproved3D": false,
+      "createdAt": "2025-06-19T07:25:42+00:00",
+      "updatedAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "prod_tg_239f26e551fd",
+      "slug": "tg-ultrabondaa-16866",
+      "categoryId": "cat_essentials",
+      "nameEn": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L",
+      "nameAm": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L",
+      "descriptionEn": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L\nprice :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1400\nLocation:  መገናኛ\nInbox :&nbsp;&nbsp; @Nagayta",
+      "descriptionAm": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L\nprice :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1400\nLocation:  መገናኛ\nInbox :&nbsp;&nbsp; @Nagayta",
+      "fabric": null,
+      "brand": "Ultra Bonda (@Ultrabondaa)",
+      "measurements": null,
+      "careNotes": "Price is placeholder — verify from https://t.me/Ultrabondaa/16866",
+      "priceEtb": "2500.00",
+      "compareAtEtb": null,
+      "status": "PUBLISHED",
+      "featured": false,
+      "isNewArrival": true,
+      "isDemoData": true,
+      "hasApproved3D": true,
+      "createdAt": "2025-06-19T07:25:42+00:00",
+      "updatedAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "prod_tg_dd5b55b620b7",
+      "slug": "tg-ultrabondaa-16864",
+      "categoryId": "cat_essentials",
+      "nameEn": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; XXL",
+      "nameAm": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; XXL",
+      "descriptionEn": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; XXL\nprice :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1400\nLocation:  መገናኛ\nInbox :&nbsp;&nbsp; @Nagayta",
+      "descriptionAm": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; XXL\nprice :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1400\nLocation:  መገናኛ\nInbox :&nbsp;&nbsp; @Nagayta",
+      "fabric": null,
+      "brand": "Ultra Bonda (@Ultrabondaa)",
+      "measurements": null,
+      "careNotes": "Price is placeholder — verify from https://t.me/Ultrabondaa/16864",
+      "priceEtb": "2500.00",
+      "compareAtEtb": null,
+      "status": "PUBLISHED",
+      "featured": false,
+      "isNewArrival": true,
+      "isDemoData": true,
+      "hasApproved3D": true,
+      "createdAt": "2025-06-19T07:25:42+00:00",
+      "updatedAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "prod_tg_2cea4a261c47",
+      "slug": "tg-ultrabondaa-16863",
+      "categoryId": "cat_essentials",
+      "nameEn": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L",
+      "nameAm": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L",
+      "descriptionEn": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L\nprice :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1400\nLocation:  መገናኛ\nInbox :&nbsp;&nbsp; @Nagayta",
+      "descriptionAm": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L\nprice :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1400\nLocation:  መገናኛ\nInbox :&nbsp;&nbsp; @Nagayta",
+      "fabric": null,
+      "brand": "Ultra Bonda (@Ultrabondaa)",
+      "measurements": null,
+      "careNotes": "Price is placeholder — verify from https://t.me/Ultrabondaa/16863",
+      "priceEtb": "2500.00",
+      "compareAtEtb": null,
+      "status": "PUBLISHED",
+      "featured": false,
+      "isNewArrival": true,
+      "isDemoData": true,
+      "hasApproved3D": false,
+      "createdAt": "2025-06-19T07:25:42+00:00",
+      "updatedAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "prod_tg_90c6c8b2011b",
+      "slug": "tg-ultrabondaa-16862",
+      "categoryId": "cat_essentials",
+      "nameEn": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; M/L",
+      "nameAm": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; M/L",
+      "descriptionEn": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; M/L\nprice :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1200\nLocation:  መገናኛ\nInbox :&nbsp;&nbsp; @Nagayta",
+      "descriptionAm": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; M/L\nprice :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1200\nLocation:  መገናኛ\nInbox :&nbsp;&nbsp; @Nagayta",
+      "fabric": null,
+      "brand": "Ultra Bonda (@Ultrabondaa)",
+      "measurements": null,
+      "careNotes": "Price is placeholder — verify from https://t.me/Ultrabondaa/16862",
+      "priceEtb": "2500.00",
+      "compareAtEtb": null,
+      "status": "PUBLISHED",
+      "featured": false,
+      "isNewArrival": true,
+      "isDemoData": true,
+      "hasApproved3D": false,
+      "createdAt": "2025-06-19T07:25:42+00:00",
+      "updatedAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "prod_tg_6cad20c72f6e",
+      "slug": "tg-ultrabondaa-16861",
+      "categoryId": "cat_essentials",
+      "nameEn": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L",
+      "nameAm": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L",
+      "descriptionEn": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L\nprice :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1400\nLocation:  መገናኛ\nInbox :&nbsp;&nbsp; @Nagayta\n\n❌Soldout/ተሽጧል",
+      "descriptionAm": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L\nprice :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1400\nLocation:  መገናኛ\nInbox :&nbsp;&nbsp; @Nagayta\n\n❌Soldout/ተሽጧል",
+      "fabric": null,
+      "brand": "Ultra Bonda (@Ultrabondaa)",
+      "measurements": null,
+      "careNotes": "Price is placeholder — verify from https://t.me/Ultrabondaa/16861",
+      "priceEtb": "2500.00",
+      "compareAtEtb": null,
+      "status": "PUBLISHED",
+      "featured": false,
+      "isNewArrival": true,
+      "isDemoData": true,
+      "hasApproved3D": false,
+      "createdAt": "2025-06-19T07:25:42+00:00",
+      "updatedAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "prod_tg_6f991c1a7b7f",
+      "slug": "tg-ultrabondaa-16860",
+      "categoryId": "cat_essentials",
+      "nameEn": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; XXL",
+      "nameAm": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; XXL",
+      "descriptionEn": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; XXL\nprice :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1300\nLocation:  መገናኛ\nInbox :&nbsp;&nbsp; @Nagayta",
+      "descriptionAm": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; XXL\nprice :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1300\nLocation:  መገናኛ\nInbox :&nbsp;&nbsp; @Nagayta",
+      "fabric": null,
+      "brand": "Ultra Bonda (@Ultrabondaa)",
+      "measurements": null,
+      "careNotes": "Price is placeholder — verify from https://t.me/Ultrabondaa/16860",
+      "priceEtb": "2500.00",
+      "compareAtEtb": null,
+      "status": "PUBLISHED",
+      "featured": false,
+      "isNewArrival": true,
+      "isDemoData": true,
+      "hasApproved3D": false,
+      "createdAt": "2025-06-19T07:25:42+00:00",
+      "updatedAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "prod_tg_e1a6cc44e23c",
+      "slug": "tg-ultrabondaa-16859",
+      "categoryId": "cat_essentials",
+      "nameEn": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; XL",
+      "nameAm": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; XL",
+      "descriptionEn": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; XL\nprice :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1300\nLocation:  መገናኛ\nInbox :&nbsp;&nbsp; @Nagayta",
+      "descriptionAm": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; XL\nprice :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1300\nLocation:  መገናኛ\nInbox :&nbsp;&nbsp; @Nagayta",
+      "fabric": null,
+      "brand": "Ultra Bonda (@Ultrabondaa)",
+      "measurements": null,
+      "careNotes": "Price is placeholder — verify from https://t.me/Ultrabondaa/16859",
+      "priceEtb": "2500.00",
+      "compareAtEtb": null,
+      "status": "PUBLISHED",
+      "featured": false,
+      "isNewArrival": true,
+      "isDemoData": true,
+      "hasApproved3D": false,
+      "createdAt": "2025-06-19T07:25:42+00:00",
+      "updatedAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "prod_tg_c1c30ff69638",
+      "slug": "tg-ultrabondaa-16857",
+      "categoryId": "cat_essentials",
+      "nameEn": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; XXL",
+      "nameAm": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; XXL",
+      "descriptionEn": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; XXL\nprice :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1400\nLocation:  መገናኛ\nInbox :&nbsp;&nbsp; @Nagayta",
+      "descriptionAm": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; XXL\nprice :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1400\nLocation:  መገናኛ\nInbox :&nbsp;&nbsp; @Nagayta",
+      "fabric": null,
+      "brand": "Ultra Bonda (@Ultrabondaa)",
+      "measurements": null,
+      "careNotes": "Price is placeholder — verify from https://t.me/Ultrabondaa/16857",
+      "priceEtb": "2500.00",
+      "compareAtEtb": null,
+      "status": "PUBLISHED",
+      "featured": false,
+      "isNewArrival": true,
+      "isDemoData": true,
+      "hasApproved3D": true,
+      "createdAt": "2025-06-19T07:25:42+00:00",
+      "updatedAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "prod_tg_4d50ee13984a",
+      "slug": "tg-ultrabondaa-16856",
+      "categoryId": "cat_essentials",
+      "nameEn": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L",
+      "nameAm": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L",
+      "descriptionEn": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L\nprice :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1500\nLocation:  መገናኛ\nInbox :&nbsp;&nbsp; @Nagayta\n\n❌Soldout/ተሽጧል",
+      "descriptionAm": "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L\nprice :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1500\nLocation:  መገናኛ\nInbox :&nbsp;&nbsp; @Nagayta\n\n❌Soldout/ተሽጧል",
+      "fabric": null,
+      "brand": "Ultra Bonda (@Ultrabondaa)",
+      "measurements": null,
+      "careNotes": "Price is placeholder — verify from https://t.me/Ultrabondaa/16856",
+      "priceEtb": "2500.00",
+      "compareAtEtb": null,
+      "status": "PUBLISHED",
+      "featured": false,
+      "isNewArrival": true,
+      "isDemoData": true,
+      "hasApproved3D": false,
+      "createdAt": "2025-06-19T07:25:42+00:00",
+      "updatedAt": "2026-12-21T08:55:57.216Z"
+    }
+  ],
+  "variants": [
+    {
+      "id": "var_bj_s",
+      "productId": "prod_brown_joggers",
+      "size": "S",
+      "color": "Espresso Brown",
+      "colorHex": "#5C3D2E",
+      "sku": "UB-BJ-BRN-S"
+    },
+    {
+      "id": "var_bj_m",
+      "productId": "prod_brown_joggers",
+      "size": "M",
+      "color": "Espresso Brown",
+      "colorHex": "#5C3D2E",
+      "sku": "UB-BJ-BRN-M"
+    },
+    {
+      "id": "var_bj_l",
+      "productId": "prod_brown_joggers",
+      "size": "L",
+      "color": "Espresso Brown",
+      "colorHex": "#5C3D2E",
+      "sku": "UB-BJ-BRN-L"
+    },
+    {
+      "id": "var_bj_xl",
+      "productId": "prod_brown_joggers",
+      "size": "XL",
+      "color": "Espresso Brown",
+      "colorHex": "#5C3D2E",
+      "sku": "UB-BJ-BRN-XL"
+    },
+    {
+      "id": "var_gs_s",
+      "productId": "prod_green_shirt",
+      "size": "S",
+      "color": "Sage Green",
+      "colorHex": "#5B7562",
+      "sku": "UB-GS-GRN-S"
+    },
+    {
+      "id": "var_gs_m",
+      "productId": "prod_green_shirt",
+      "size": "M",
+      "color": "Sage Green",
+      "colorHex": "#5B7562",
+      "sku": "UB-GS-GRN-M"
+    },
+    {
+      "id": "var_gs_l",
+      "productId": "prod_green_shirt",
+      "size": "L",
+      "color": "Sage Green",
+      "colorHex": "#5B7562",
+      "sku": "UB-GS-GRN-L"
+    },
+    {
+      "id": "var_gs_xl",
+      "productId": "prod_green_shirt",
+      "size": "XL",
+      "color": "Sage Green",
+      "colorHex": "#5B7562",
+      "sku": "UB-GS-GRN-XL"
+    },
+    {
+      "id": "var_tg_21047ab23e60",
+      "productId": "prod_tg_c06d6266309e",
+      "size": "M",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16896-M"
+    },
+    {
+      "id": "var_tg_2273d16bf7fd",
+      "productId": "prod_tg_c06d6266309e",
+      "size": "L",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16896-L"
+    },
+    {
+      "id": "var_tg_eb344fec0d59",
+      "productId": "prod_tg_c06d6266309e",
+      "size": "XL",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16896-XL"
+    },
+    {
+      "id": "var_tg_733c530aebd1",
+      "productId": "prod_tg_df37d47bfc38",
+      "size": "M",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16886-M"
+    },
+    {
+      "id": "var_tg_914aefea8b03",
+      "productId": "prod_tg_df37d47bfc38",
+      "size": "L",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16886-L"
+    },
+    {
+      "id": "var_tg_670ecee344f8",
+      "productId": "prod_tg_df37d47bfc38",
+      "size": "XL",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16886-XL"
+    },
+    {
+      "id": "var_tg_f58a8f5c7ba5",
+      "productId": "prod_tg_c64c98dce419",
+      "size": "M",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16876-M"
+    },
+    {
+      "id": "var_tg_b70e89f563fe",
+      "productId": "prod_tg_c64c98dce419",
+      "size": "L",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16876-L"
+    },
+    {
+      "id": "var_tg_fc3f76eeef83",
+      "productId": "prod_tg_c64c98dce419",
+      "size": "XL",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16876-XL"
+    },
+    {
+      "id": "var_tg_140a6bda5308",
+      "productId": "prod_tg_9466934248d5",
+      "size": "M",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16874-M"
+    },
+    {
+      "id": "var_tg_131d0e2fc61f",
+      "productId": "prod_tg_9466934248d5",
+      "size": "L",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16874-L"
+    },
+    {
+      "id": "var_tg_825a183edee2",
+      "productId": "prod_tg_9466934248d5",
+      "size": "XL",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16874-XL"
+    },
+    {
+      "id": "var_tg_fb543edd9405",
+      "productId": "prod_tg_58b8e05ef3e6",
+      "size": "M",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16872-M"
+    },
+    {
+      "id": "var_tg_67b1bb97dc1b",
+      "productId": "prod_tg_58b8e05ef3e6",
+      "size": "L",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16872-L"
+    },
+    {
+      "id": "var_tg_42872bbfc437",
+      "productId": "prod_tg_58b8e05ef3e6",
+      "size": "XL",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16872-XL"
+    },
+    {
+      "id": "var_tg_12808de440b0",
+      "productId": "prod_tg_6634108ebca9",
+      "size": "M",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16871-M"
+    },
+    {
+      "id": "var_tg_5e731d38bb04",
+      "productId": "prod_tg_6634108ebca9",
+      "size": "L",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16871-L"
+    },
+    {
+      "id": "var_tg_20bb4bb22aef",
+      "productId": "prod_tg_6634108ebca9",
+      "size": "XL",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16871-XL"
+    },
+    {
+      "id": "var_tg_333c74a28a99",
+      "productId": "prod_tg_515cf643b5e8",
+      "size": "M",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16870-M"
+    },
+    {
+      "id": "var_tg_b8fddab733ef",
+      "productId": "prod_tg_515cf643b5e8",
+      "size": "L",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16870-L"
+    },
+    {
+      "id": "var_tg_17ff301b2f83",
+      "productId": "prod_tg_515cf643b5e8",
+      "size": "XL",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16870-XL"
+    },
+    {
+      "id": "var_tg_689980eb5edf",
+      "productId": "prod_tg_30a4dd7ca81b",
+      "size": "M",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16869-M"
+    },
+    {
+      "id": "var_tg_9f1eb8783a98",
+      "productId": "prod_tg_30a4dd7ca81b",
+      "size": "L",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16869-L"
+    },
+    {
+      "id": "var_tg_a7dbeaa6b1de",
+      "productId": "prod_tg_30a4dd7ca81b",
+      "size": "XL",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16869-XL"
+    },
+    {
+      "id": "var_tg_4c50139e7738",
+      "productId": "prod_tg_a92639f57ceb",
+      "size": "M",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16868-M"
+    },
+    {
+      "id": "var_tg_acf74e090011",
+      "productId": "prod_tg_a92639f57ceb",
+      "size": "L",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16868-L"
+    },
+    {
+      "id": "var_tg_22713a6d6bef",
+      "productId": "prod_tg_a92639f57ceb",
+      "size": "XL",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16868-XL"
+    },
+    {
+      "id": "var_tg_6f0c96777e02",
+      "productId": "prod_tg_239f26e551fd",
+      "size": "M",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16866-M"
+    },
+    {
+      "id": "var_tg_4bd81dcc3848",
+      "productId": "prod_tg_239f26e551fd",
+      "size": "L",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16866-L"
+    },
+    {
+      "id": "var_tg_8b0ad9137964",
+      "productId": "prod_tg_239f26e551fd",
+      "size": "XL",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16866-XL"
+    },
+    {
+      "id": "var_tg_4932e0dc5238",
+      "productId": "prod_tg_dd5b55b620b7",
+      "size": "M",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16864-M"
+    },
+    {
+      "id": "var_tg_0f19737c4cd4",
+      "productId": "prod_tg_dd5b55b620b7",
+      "size": "L",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16864-L"
+    },
+    {
+      "id": "var_tg_97a4a5f598d8",
+      "productId": "prod_tg_dd5b55b620b7",
+      "size": "XL",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16864-XL"
+    },
+    {
+      "id": "var_tg_c8810f0b2f71",
+      "productId": "prod_tg_2cea4a261c47",
+      "size": "M",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16863-M"
+    },
+    {
+      "id": "var_tg_a9ead3646951",
+      "productId": "prod_tg_2cea4a261c47",
+      "size": "L",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16863-L"
+    },
+    {
+      "id": "var_tg_7a31fcf5e28b",
+      "productId": "prod_tg_2cea4a261c47",
+      "size": "XL",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16863-XL"
+    },
+    {
+      "id": "var_tg_63287b2069f9",
+      "productId": "prod_tg_90c6c8b2011b",
+      "size": "M",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16862-M"
+    },
+    {
+      "id": "var_tg_a4ea5c25d557",
+      "productId": "prod_tg_90c6c8b2011b",
+      "size": "L",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16862-L"
+    },
+    {
+      "id": "var_tg_59b265dbd3a8",
+      "productId": "prod_tg_90c6c8b2011b",
+      "size": "XL",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16862-XL"
+    },
+    {
+      "id": "var_tg_cd9f28985f91",
+      "productId": "prod_tg_6cad20c72f6e",
+      "size": "M",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16861-M"
+    },
+    {
+      "id": "var_tg_666533460a45",
+      "productId": "prod_tg_6cad20c72f6e",
+      "size": "L",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16861-L"
+    },
+    {
+      "id": "var_tg_c4540f1824bd",
+      "productId": "prod_tg_6cad20c72f6e",
+      "size": "XL",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16861-XL"
+    },
+    {
+      "id": "var_tg_de9d6a03ab48",
+      "productId": "prod_tg_6f991c1a7b7f",
+      "size": "M",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16860-M"
+    },
+    {
+      "id": "var_tg_ad8d26971bd9",
+      "productId": "prod_tg_6f991c1a7b7f",
+      "size": "L",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16860-L"
+    },
+    {
+      "id": "var_tg_11f23863235b",
+      "productId": "prod_tg_6f991c1a7b7f",
+      "size": "XL",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16860-XL"
+    },
+    {
+      "id": "var_tg_50a7bb7d2b3d",
+      "productId": "prod_tg_e1a6cc44e23c",
+      "size": "M",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16859-M"
+    },
+    {
+      "id": "var_tg_c4ffa2b6596e",
+      "productId": "prod_tg_e1a6cc44e23c",
+      "size": "L",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16859-L"
+    },
+    {
+      "id": "var_tg_9a4a4b59a1af",
+      "productId": "prod_tg_e1a6cc44e23c",
+      "size": "XL",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16859-XL"
+    },
+    {
+      "id": "var_tg_68e8e5dbc705",
+      "productId": "prod_tg_c1c30ff69638",
+      "size": "M",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16857-M"
+    },
+    {
+      "id": "var_tg_3a62704f75ba",
+      "productId": "prod_tg_c1c30ff69638",
+      "size": "L",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16857-L"
+    },
+    {
+      "id": "var_tg_3a784fd40ca5",
+      "productId": "prod_tg_c1c30ff69638",
+      "size": "XL",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16857-XL"
+    },
+    {
+      "id": "var_tg_593f70fe4131",
+      "productId": "prod_tg_4d50ee13984a",
+      "size": "M",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16856-M"
+    },
+    {
+      "id": "var_tg_4ca2e229b305",
+      "productId": "prod_tg_4d50ee13984a",
+      "size": "L",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16856-L"
+    },
+    {
+      "id": "var_tg_404e13f7a2da",
+      "productId": "prod_tg_4d50ee13984a",
+      "size": "XL",
+      "color": "As Shown",
+      "colorHex": "#524B47",
+      "sku": "UB-TG16856-XL"
+    }
+  ],
+  "stock": [
+    {
+      "variantId": "var_bj_s",
+      "branchId": "br_megenagna",
+      "quantity": 4,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_bj_s",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_bj_m",
+      "branchId": "br_megenagna",
+      "quantity": 7,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_bj_m",
+      "branchId": "br_piassa",
+      "quantity": 5,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_bj_l",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_bj_l",
+      "branchId": "br_piassa",
+      "quantity": 4,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_bj_xl",
+      "branchId": "br_megenagna",
+      "quantity": 1,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_bj_xl",
+      "branchId": "br_piassa",
+      "quantity": 3,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_gs_s",
+      "branchId": "br_megenagna",
+      "quantity": 5,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_gs_s",
+      "branchId": "br_piassa",
+      "quantity": 3,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_gs_m",
+      "branchId": "br_megenagna",
+      "quantity": 7,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_gs_m",
+      "branchId": "br_piassa",
+      "quantity": 6,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_gs_l",
+      "branchId": "br_megenagna",
+      "quantity": 4,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_gs_l",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_gs_xl",
+      "branchId": "br_megenagna",
+      "quantity": 3,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_gs_xl",
+      "branchId": "br_piassa",
+      "quantity": 1,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_21047ab23e60",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_21047ab23e60",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_2273d16bf7fd",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_2273d16bf7fd",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_eb344fec0d59",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_eb344fec0d59",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_733c530aebd1",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_733c530aebd1",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_914aefea8b03",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_914aefea8b03",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_670ecee344f8",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_670ecee344f8",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_f58a8f5c7ba5",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_f58a8f5c7ba5",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_b70e89f563fe",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_b70e89f563fe",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_fc3f76eeef83",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_fc3f76eeef83",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_140a6bda5308",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_140a6bda5308",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_131d0e2fc61f",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_131d0e2fc61f",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_825a183edee2",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_825a183edee2",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_fb543edd9405",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_fb543edd9405",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_67b1bb97dc1b",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_67b1bb97dc1b",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_42872bbfc437",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_42872bbfc437",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_12808de440b0",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_12808de440b0",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_5e731d38bb04",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_5e731d38bb04",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_20bb4bb22aef",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_20bb4bb22aef",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_333c74a28a99",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_333c74a28a99",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_b8fddab733ef",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_b8fddab733ef",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_17ff301b2f83",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_17ff301b2f83",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_689980eb5edf",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_689980eb5edf",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_9f1eb8783a98",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_9f1eb8783a98",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_a7dbeaa6b1de",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_a7dbeaa6b1de",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_4c50139e7738",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_4c50139e7738",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_acf74e090011",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_acf74e090011",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_22713a6d6bef",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_22713a6d6bef",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_6f0c96777e02",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_6f0c96777e02",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_4bd81dcc3848",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_4bd81dcc3848",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_8b0ad9137964",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_8b0ad9137964",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_4932e0dc5238",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_4932e0dc5238",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_0f19737c4cd4",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_0f19737c4cd4",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_97a4a5f598d8",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_97a4a5f598d8",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_c8810f0b2f71",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_c8810f0b2f71",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_a9ead3646951",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_a9ead3646951",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_7a31fcf5e28b",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_7a31fcf5e28b",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_63287b2069f9",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_63287b2069f9",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_a4ea5c25d557",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_a4ea5c25d557",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_59b265dbd3a8",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_59b265dbd3a8",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_cd9f28985f91",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_cd9f28985f91",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_666533460a45",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_666533460a45",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_c4540f1824bd",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_c4540f1824bd",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_de9d6a03ab48",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_de9d6a03ab48",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_ad8d26971bd9",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_ad8d26971bd9",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_11f23863235b",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_11f23863235b",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_50a7bb7d2b3d",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_50a7bb7d2b3d",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_c4ffa2b6596e",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_c4ffa2b6596e",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_9a4a4b59a1af",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_9a4a4b59a1af",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_68e8e5dbc705",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_68e8e5dbc705",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_3a62704f75ba",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_3a62704f75ba",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_3a784fd40ca5",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_3a784fd40ca5",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_593f70fe4131",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_593f70fe4131",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_4ca2e229b305",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_4ca2e229b305",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_404e13f7a2da",
+      "branchId": "br_megenagna",
+      "quantity": 2,
+      "reserved": 0
+    },
+    {
+      "variantId": "var_tg_404e13f7a2da",
+      "branchId": "br_piassa",
+      "quantity": 2,
+      "reserved": 0
+    }
+  ],
+  "assets": [
+    {
+      "id": "ast_bj_orig_f",
+      "productId": "prod_brown_joggers",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/prod_brown_joggers/front.jpg",
+      "publicUrl": "/demo/brown-joggers-front.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 457685,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:46:39.928Z"
+    },
+    {
+      "id": "ast_bj_proc_f",
+      "productId": "prod_brown_joggers",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "processed/prod_brown_joggers/front.jpg",
+      "publicUrl": "/demo/brown-joggers-front.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 457685,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:46:39.928Z"
+    },
+    {
+      "id": "ast_bj_orig_b",
+      "productId": "prod_brown_joggers",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "BACK",
+      "storageKey": "originals/prod_brown_joggers/back.jpg",
+      "publicUrl": "/demo/brown-joggers-back.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 457009,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:46:39.928Z"
+    },
+    {
+      "id": "ast_bj_proc_b",
+      "productId": "prod_brown_joggers",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "BACK",
+      "storageKey": "processed/prod_brown_joggers/back.jpg",
+      "publicUrl": "/demo/brown-joggers-back.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 457009,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:46:39.928Z"
+    },
+    {
+      "id": "ast_bj_3d",
+      "productId": "prod_brown_joggers",
+      "type": "MODEL_3D_GLB",
+      "viewAngle": "THREE_D",
+      "storageKey": "models/prod_brown_joggers/demo-scene.glb",
+      "publicUrl": "/demo/brown-joggers-front.jpg",
+      "mimeType": "model/gltf-binary",
+      "sizeBytes": 124000,
+      "aiGenerated": true,
+      "approved": true,
+      "createdAt": "2026-12-21T08:46:39.928Z"
+    },
+    {
+      "id": "ast_gs_orig_f",
+      "productId": "prod_green_shirt",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/prod_green_shirt/front.jpg",
+      "publicUrl": "/demo/green-striped-shirt-front.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 544472,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:46:39.928Z"
+    },
+    {
+      "id": "ast_gs_proc_f",
+      "productId": "prod_green_shirt",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "processed/prod_green_shirt/front.jpg",
+      "publicUrl": "/demo/green-striped-shirt-front.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 544472,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:46:39.928Z"
+    },
+    {
+      "id": "ast_gs_orig_b",
+      "productId": "prod_green_shirt",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "BACK",
+      "storageKey": "originals/prod_green_shirt/back.jpg",
+      "publicUrl": "/demo/green-striped-shirt-back.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 498000,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:46:39.928Z"
+    },
+    {
+      "id": "ast_gs_proc_b",
+      "productId": "prod_green_shirt",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "BACK",
+      "storageKey": "processed/prod_green_shirt/back.jpg",
+      "publicUrl": "/demo/green-striped-shirt-back.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 498000,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:46:39.928Z"
+    },
+    {
+      "id": "ast_gs_3d",
+      "productId": "prod_green_shirt",
+      "type": "MODEL_3D_GLB",
+      "viewAngle": "THREE_D",
+      "storageKey": "models/prod_green_shirt/demo-scene.glb",
+      "publicUrl": "/demo/green-striped-shirt-front.jpg",
+      "mimeType": "model/gltf-binary",
+      "sizeBytes": 128000,
+      "aiGenerated": true,
+      "approved": true,
+      "createdAt": "2026-12-21T08:46:39.928Z"
+    },
+    {
+      "id": "ast_tg_d02b521a0f99",
+      "productId": "prod_tg_c06d6266309e",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/telegram/ultrabondaa-16896-0.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16896-0.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 86183,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_f0201617260d",
+      "productId": "prod_tg_c06d6266309e",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/telegram/ultrabondaa-16896-0.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16896-0.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 86183,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_86b45f6c78e2",
+      "productId": "prod_tg_c06d6266309e",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "BACK",
+      "storageKey": "originals/telegram/ultrabondaa-16896-1.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16896-1.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 90691,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_79d45c058243",
+      "productId": "prod_tg_c06d6266309e",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "BACK",
+      "storageKey": "originals/telegram/ultrabondaa-16896-1.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16896-1.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 90691,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_38535d9ebff0",
+      "productId": "prod_tg_c06d6266309e",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "SIDE",
+      "storageKey": "originals/telegram/ultrabondaa-16896-2.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16896-2.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 94109,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_6b10fbffee49",
+      "productId": "prod_tg_c06d6266309e",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "SIDE",
+      "storageKey": "originals/telegram/ultrabondaa-16896-2.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16896-2.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 94109,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_04e48c710b99",
+      "productId": "prod_tg_c06d6266309e",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16896-3.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16896-3.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 118915,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_61fe7a6ef483",
+      "productId": "prod_tg_c06d6266309e",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16896-3.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16896-3.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 118915,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_ebf8fbc79ad0",
+      "productId": "prod_tg_c06d6266309e",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16896-4.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16896-4.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 90698,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_436c9bd62128",
+      "productId": "prod_tg_c06d6266309e",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16896-4.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16896-4.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 90698,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_4d24402b0702",
+      "productId": "prod_tg_c06d6266309e",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16896-5.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16896-5.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 96185,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_afef01bc0969",
+      "productId": "prod_tg_c06d6266309e",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16896-5.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16896-5.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 96185,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_9f734ec4a2c6",
+      "productId": "prod_tg_c06d6266309e",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16896-6.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16896-6.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 90391,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_d356a84fc7ca",
+      "productId": "prod_tg_c06d6266309e",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16896-6.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16896-6.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 90391,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_8be0226baef4",
+      "productId": "prod_tg_c06d6266309e",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16896-7.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16896-7.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 86711,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_60c905f0c992",
+      "productId": "prod_tg_c06d6266309e",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16896-7.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16896-7.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 86711,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_62df69e72fa5",
+      "productId": "prod_tg_c06d6266309e",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16896-8.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16896-8.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 85166,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_3eab02536f92",
+      "productId": "prod_tg_c06d6266309e",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16896-8.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16896-8.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 85166,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_4a0937ad194b",
+      "productId": "prod_tg_c06d6266309e",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16896-9.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16896-9.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 111878,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_f74a2407ee0a",
+      "productId": "prod_tg_c06d6266309e",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16896-9.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16896-9.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 111878,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_55b78531ce11",
+      "productId": "prod_tg_df37d47bfc38",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/telegram/ultrabondaa-16886-0.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16886-0.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 91824,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_a7d25fa925d5",
+      "productId": "prod_tg_df37d47bfc38",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/telegram/ultrabondaa-16886-0.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16886-0.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 91824,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_ea0e2d24024a",
+      "productId": "prod_tg_df37d47bfc38",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "BACK",
+      "storageKey": "originals/telegram/ultrabondaa-16886-1.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16886-1.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 102777,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_09c1eb32bcbc",
+      "productId": "prod_tg_df37d47bfc38",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "BACK",
+      "storageKey": "originals/telegram/ultrabondaa-16886-1.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16886-1.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 102777,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_497eaf1cdc1b",
+      "productId": "prod_tg_df37d47bfc38",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "SIDE",
+      "storageKey": "originals/telegram/ultrabondaa-16886-2.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16886-2.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 103820,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_77f69ff210de",
+      "productId": "prod_tg_df37d47bfc38",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "SIDE",
+      "storageKey": "originals/telegram/ultrabondaa-16886-2.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16886-2.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 103820,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_32475101f433",
+      "productId": "prod_tg_df37d47bfc38",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16886-3.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16886-3.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 86868,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_bdcf852cc108",
+      "productId": "prod_tg_df37d47bfc38",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16886-3.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16886-3.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 86868,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_993ed97b6b12",
+      "productId": "prod_tg_df37d47bfc38",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16886-4.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16886-4.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 87494,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_ecfbf6170c2a",
+      "productId": "prod_tg_df37d47bfc38",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16886-4.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16886-4.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 87494,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_776246049814",
+      "productId": "prod_tg_df37d47bfc38",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16886-5.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16886-5.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 112050,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_10d90fd868cf",
+      "productId": "prod_tg_df37d47bfc38",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16886-5.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16886-5.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 112050,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_264d4d0b9677",
+      "productId": "prod_tg_df37d47bfc38",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16886-6.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16886-6.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 90066,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_d9101506602a",
+      "productId": "prod_tg_df37d47bfc38",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16886-6.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16886-6.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 90066,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_049b5949bb1c",
+      "productId": "prod_tg_df37d47bfc38",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16886-7.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16886-7.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 92643,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_e054eb0cd456",
+      "productId": "prod_tg_df37d47bfc38",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16886-7.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16886-7.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 92643,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_136f89e3fdf7",
+      "productId": "prod_tg_df37d47bfc38",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16886-8.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16886-8.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 78340,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_3e7bb63d546f",
+      "productId": "prod_tg_df37d47bfc38",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16886-8.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16886-8.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 78340,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_8a9d73d9bd1f",
+      "productId": "prod_tg_df37d47bfc38",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16886-9.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16886-9.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 82323,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_32b879f51175",
+      "productId": "prod_tg_df37d47bfc38",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16886-9.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16886-9.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 82323,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_d5c7b2493978",
+      "productId": "prod_tg_c64c98dce419",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/telegram/ultrabondaa-16876-0.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16876-0.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 76383,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_c59d10d1a67f",
+      "productId": "prod_tg_c64c98dce419",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/telegram/ultrabondaa-16876-0.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16876-0.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 76383,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_5e8f86379780",
+      "productId": "prod_tg_c64c98dce419",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "BACK",
+      "storageKey": "originals/telegram/ultrabondaa-16876-1.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16876-1.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 88512,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_9f490bffeebb",
+      "productId": "prod_tg_c64c98dce419",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "BACK",
+      "storageKey": "originals/telegram/ultrabondaa-16876-1.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16876-1.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 88512,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_7021d5cb6143",
+      "productId": "prod_tg_c64c98dce419",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "SIDE",
+      "storageKey": "originals/telegram/ultrabondaa-16876-2.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16876-2.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 109834,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_46939555c142",
+      "productId": "prod_tg_c64c98dce419",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "SIDE",
+      "storageKey": "originals/telegram/ultrabondaa-16876-2.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16876-2.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 109834,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_c86a73565574",
+      "productId": "prod_tg_c64c98dce419",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16876-3.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16876-3.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 91639,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_a89b7ca52387",
+      "productId": "prod_tg_c64c98dce419",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16876-3.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16876-3.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 91639,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_760252b7dcb3",
+      "productId": "prod_tg_c64c98dce419",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16876-4.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16876-4.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 83133,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_db068d22666a",
+      "productId": "prod_tg_c64c98dce419",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16876-4.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16876-4.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 83133,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_7e46e35c4e33",
+      "productId": "prod_tg_c64c98dce419",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16876-5.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16876-5.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 111000,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_09e3daab3e78",
+      "productId": "prod_tg_c64c98dce419",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16876-5.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16876-5.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 111000,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_46febbc23c6a",
+      "productId": "prod_tg_c64c98dce419",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16876-6.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16876-6.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 96340,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_cdeb61adf50c",
+      "productId": "prod_tg_c64c98dce419",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16876-6.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16876-6.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 96340,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_7b7acc4d74c7",
+      "productId": "prod_tg_c64c98dce419",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16876-7.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16876-7.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 84095,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_7b09c961b26f",
+      "productId": "prod_tg_c64c98dce419",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16876-7.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16876-7.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 84095,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_54c7d531b2b9",
+      "productId": "prod_tg_c64c98dce419",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16876-8.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16876-8.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 83570,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_1c277f5d70ee",
+      "productId": "prod_tg_c64c98dce419",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16876-8.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16876-8.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 83570,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_72985586ceb6",
+      "productId": "prod_tg_c64c98dce419",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16876-9.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16876-9.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 96049,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_2629820bfbb4",
+      "productId": "prod_tg_c64c98dce419",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "DETAIL",
+      "storageKey": "originals/telegram/ultrabondaa-16876-9.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16876-9.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 96049,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_689a716fc005",
+      "productId": "prod_tg_9466934248d5",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/telegram/ultrabondaa-16874-0.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16874-0.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 79064,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_1d3d04a18ad7",
+      "productId": "prod_tg_9466934248d5",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/telegram/ultrabondaa-16874-0.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16874-0.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 79064,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_857de64c0cb2",
+      "productId": "prod_tg_9466934248d5",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "BACK",
+      "storageKey": "originals/telegram/ultrabondaa-16874-1.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16874-1.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 96885,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_924be6ea0703",
+      "productId": "prod_tg_9466934248d5",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "BACK",
+      "storageKey": "originals/telegram/ultrabondaa-16874-1.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16874-1.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 96885,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_f95083e86b7a",
+      "productId": "prod_tg_58b8e05ef3e6",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/telegram/ultrabondaa-16872-0.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16872-0.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 98161,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_49449a2a418a",
+      "productId": "prod_tg_58b8e05ef3e6",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/telegram/ultrabondaa-16872-0.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16872-0.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 98161,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_06bf250246a6",
+      "productId": "prod_tg_58b8e05ef3e6",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "BACK",
+      "storageKey": "originals/telegram/ultrabondaa-16872-1.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16872-1.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 185952,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_b12264638bd8",
+      "productId": "prod_tg_58b8e05ef3e6",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "BACK",
+      "storageKey": "originals/telegram/ultrabondaa-16872-1.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16872-1.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 185952,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_bb47d380fb33",
+      "productId": "prod_tg_6634108ebca9",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/telegram/ultrabondaa-16871-0.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16871-0.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 111031,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_83a9ee59edd7",
+      "productId": "prod_tg_6634108ebca9",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/telegram/ultrabondaa-16871-0.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16871-0.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 111031,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_3730da6dd103",
+      "productId": "prod_tg_515cf643b5e8",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/telegram/ultrabondaa-16870-0.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16870-0.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 96050,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_c176971c09b3",
+      "productId": "prod_tg_515cf643b5e8",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/telegram/ultrabondaa-16870-0.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16870-0.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 96050,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_6fdfa3928f5f",
+      "productId": "prod_tg_30a4dd7ca81b",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/telegram/ultrabondaa-16869-0.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16869-0.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 106953,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_0add049ddd03",
+      "productId": "prod_tg_30a4dd7ca81b",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/telegram/ultrabondaa-16869-0.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16869-0.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 106953,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_2a1d345badc0",
+      "productId": "prod_tg_a92639f57ceb",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/telegram/ultrabondaa-16868-0.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16868-0.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 113207,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_47cb24cf8177",
+      "productId": "prod_tg_a92639f57ceb",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/telegram/ultrabondaa-16868-0.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16868-0.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 113207,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_6a12fa29abc4",
+      "productId": "prod_tg_239f26e551fd",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/telegram/ultrabondaa-16866-0.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16866-0.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 102432,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_cd3d0b79c439",
+      "productId": "prod_tg_239f26e551fd",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/telegram/ultrabondaa-16866-0.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16866-0.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 102432,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_7710dd746bc1",
+      "productId": "prod_tg_239f26e551fd",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "BACK",
+      "storageKey": "originals/telegram/ultrabondaa-16866-1.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16866-1.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 109979,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_1ea2bb5f3ffd",
+      "productId": "prod_tg_239f26e551fd",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "BACK",
+      "storageKey": "originals/telegram/ultrabondaa-16866-1.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16866-1.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 109979,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_280e6700bc93",
+      "productId": "prod_tg_dd5b55b620b7",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/telegram/ultrabondaa-16864-0.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16864-0.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 69279,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_f03a97fb9f67",
+      "productId": "prod_tg_dd5b55b620b7",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/telegram/ultrabondaa-16864-0.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16864-0.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 69279,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_c06af2351dc2",
+      "productId": "prod_tg_dd5b55b620b7",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "BACK",
+      "storageKey": "originals/telegram/ultrabondaa-16864-1.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16864-1.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 90125,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_cfdf895f21c0",
+      "productId": "prod_tg_dd5b55b620b7",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "BACK",
+      "storageKey": "originals/telegram/ultrabondaa-16864-1.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16864-1.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 90125,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_2308a9fc2317",
+      "productId": "prod_tg_2cea4a261c47",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/telegram/ultrabondaa-16863-0.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16863-0.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 57555,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_b9dd4d6ffb0e",
+      "productId": "prod_tg_2cea4a261c47",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/telegram/ultrabondaa-16863-0.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16863-0.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 57555,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_0f973a3f1db6",
+      "productId": "prod_tg_90c6c8b2011b",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/telegram/ultrabondaa-16862-0.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16862-0.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 111840,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_28c2258820db",
+      "productId": "prod_tg_90c6c8b2011b",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/telegram/ultrabondaa-16862-0.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16862-0.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 111840,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_36ed7238fc30",
+      "productId": "prod_tg_6cad20c72f6e",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/telegram/ultrabondaa-16861-0.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16861-0.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 71374,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_3b22c326b32e",
+      "productId": "prod_tg_6cad20c72f6e",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/telegram/ultrabondaa-16861-0.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16861-0.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 71374,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_cf3bfcb11d3c",
+      "productId": "prod_tg_6f991c1a7b7f",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/telegram/ultrabondaa-16860-0.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16860-0.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 58460,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_7a43de4b2c9b",
+      "productId": "prod_tg_6f991c1a7b7f",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/telegram/ultrabondaa-16860-0.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16860-0.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 58460,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_bbe0ec5af80e",
+      "productId": "prod_tg_e1a6cc44e23c",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/telegram/ultrabondaa-16859-0.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16859-0.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 123731,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_603ed829e9af",
+      "productId": "prod_tg_e1a6cc44e23c",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/telegram/ultrabondaa-16859-0.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16859-0.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 123731,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_98b0b6fac11b",
+      "productId": "prod_tg_c1c30ff69638",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/telegram/ultrabondaa-16857-0.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16857-0.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 90897,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_fac0cfea2c2d",
+      "productId": "prod_tg_c1c30ff69638",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/telegram/ultrabondaa-16857-0.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16857-0.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 90897,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_0323b2e259b8",
+      "productId": "prod_tg_c1c30ff69638",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "BACK",
+      "storageKey": "originals/telegram/ultrabondaa-16857-1.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16857-1.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 128602,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_5b93f935008f",
+      "productId": "prod_tg_c1c30ff69638",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "BACK",
+      "storageKey": "originals/telegram/ultrabondaa-16857-1.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16857-1.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 128602,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_1db9a7fcc822",
+      "productId": "prod_tg_4d50ee13984a",
+      "type": "ORIGINAL_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/telegram/ultrabondaa-16856-0.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16856-0.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 61638,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "ast_tg_p_3550050ef937",
+      "productId": "prod_tg_4d50ee13984a",
+      "type": "PROCESSED_IMAGE",
+      "viewAngle": "FRONT",
+      "storageKey": "originals/telegram/ultrabondaa-16856-0.jpg",
+      "publicUrl": "/uploads/originals/telegram/ultrabondaa-16856-0.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 61638,
+      "aiGenerated": false,
+      "approved": true,
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    }
+  ],
+  "aiJobs": [],
+  "deliveryZones": [
+    {
+      "id": "dz_bole",
+      "city": "Addis Ababa",
+      "areaEn": "Bole & Edna Mall",
+      "areaAm": "ቦሌ እና ኤድና ሞል",
+      "feeEtb": "150.00",
+      "estimatedDays": "Same day",
+      "active": true
+    },
+    {
+      "id": "dz_meg",
+      "city": "Addis Ababa",
+      "areaEn": "Megenagna & CMC",
+      "areaAm": "መገናኛ እና ሲኤምሲ",
+      "feeEtb": "120.00",
+      "estimatedDays": "Same day",
+      "active": true
+    },
+    {
+      "id": "dz_piassa",
+      "city": "Addis Ababa",
+      "areaEn": "Piassa & Arat Kilo",
+      "areaAm": "ፒያሳ እና አራት ኪሎ",
+      "feeEtb": "120.00",
+      "estimatedDays": "Same day",
+      "active": true
+    },
+    {
+      "id": "dz_kaz",
+      "city": "Addis Ababa",
+      "areaEn": "Kazanchis & Sarbet",
+      "areaAm": "ካዛንቺስ እና ሳርቤት",
+      "feeEtb": "150.00",
+      "estimatedDays": "Same day",
+      "active": true
+    },
+    {
+      "id": "dz_adama",
+      "city": "Adama",
+      "areaEn": "Adama City Center",
+      "areaAm": "አዳማ ከተማ",
+      "feeEtb": "350.00",
+      "estimatedDays": "1–2 days",
+      "active": true
+    },
+    {
+      "id": "dz_hawassa",
+      "city": "Hawassa",
+      "areaEn": "Hawassa City",
+      "areaAm": "ሀዋሳ ከተማ",
+      "feeEtb": "450.00",
+      "estimatedDays": "2–3 days",
+      "active": true
+    },
+    {
+      "id": "dz_bahirdar",
+      "city": "Bahir Dar",
+      "areaEn": "Bahir Dar City",
+      "areaAm": "ባህር ዳር ከተማ",
+      "feeEtb": "500.00",
+      "estimatedDays": "2–3 days",
+      "active": true
+    },
+    {
+      "id": "dz_diredawa",
+      "city": "Dire Dawa",
+      "areaEn": "Dire Dawa City",
+      "areaAm": "ድሬዳዋ ከተማ",
+      "feeEtb": "500.00",
+      "estimatedDays": "2–3 days",
+      "active": true
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord_7f38c1b5a3d3",
+      "orderNumber": "UB42799933",
+      "trackingToken": "trk_67e685bbfffeaa9e",
+      "branchId": "br_megenagna",
+      "deliveryZoneId": "dz_bole",
+      "customerName": "Telebirr Tester",
+      "customerPhone": "+251911998877",
+      "shippingAddress": "Megenagna, Addis Ababa",
+      "subtotalEtb": "2850.00",
+      "deliveryFeeEtb": "150.00",
+      "totalEtb": "3000.00",
+      "paymentMethod": "TELEBIRR",
+      "paymentStatus": "PAID",
+      "status": "CONFIRMED",
+      "notes": null,
+      "createdAt": "2026-12-21T08:46:39.933Z",
+      "updatedAt": "2026-12-21T08:46:39.941Z",
+      "items": [
+        {
+          "id": "oi_d51afa06bfcb",
+          "orderId": "ord_7f38c1b5a3d3",
+          "variantId": "var_gs_m",
+          "quantity": 1,
+          "unitPriceEtb": "2850.00",
+          "productNameEn": "Sage Green Striped Button-Up Shirt",
+          "productNameAm": "አረንጓዴ መስመር ያለው ሸሚዝ",
+          "size": "M",
+          "color": "Sage Green",
+          "sku": "UB-GS-GRN-M"
+        }
+      ],
+      "delivery": {
+        "id": "del_d0409d1a2a9f",
+        "orderId": "ord_7f38c1b5a3d3",
+        "staffId": null,
+        "staffName": null,
+        "address": "Megenagna, Addis Ababa",
+        "status": "ASSIGNED",
+        "cashCollectedEtb": "0.00",
+        "notes": null,
+        "updatedAt": "2026-12-21T08:46:39.933Z"
+      },
+      "payment": {
+        "id": "pay_853a86fef674",
+        "orderId": "ord_7f38c1b5a3d3",
+        "provider": "telebirr-demo",
+        "merchantOrderId": "UBUB42799933531AE7",
+        "status": "PAID",
+        "amountEtb": "3000.00",
+        "rawResponse": {
+          "merchant_order_id": "UBUB42799933531AE7",
+          "trade_status": "SUCCESS"
+        },
+        "createdAt": "2026-12-21T08:46:39.933Z",
+        "updatedAt": "2026-12-21T08:46:39.941Z"
+      }
+    },
+    {
+      "id": "ord_sample_1",
+      "orderNumber": "UB26120001",
+      "trackingToken": "trk_demo_alpha01",
+      "branchId": "br_megenagna",
+      "deliveryZoneId": "dz_bole",
+      "customerName": "Hanna Girma",
+      "customerPhone": "+251911234567",
+      "shippingAddress": "Bole Medhanialem, near Morning Star Mall",
+      "subtotalEtb": "3450.00",
+      "deliveryFeeEtb": "150.00",
+      "totalEtb": "3600.00",
+      "paymentMethod": "TELEBIRR",
+      "paymentStatus": "PAID",
+      "status": "DELIVERED",
+      "notes": "Sample demo order",
+      "createdAt": "2026-12-19T08:46:39.929Z",
+      "updatedAt": "2026-12-20T08:46:39.929Z",
+      "items": [
+        {
+          "id": "oi_1",
+          "orderId": "ord_sample_1",
+          "variantId": "var_bj_m",
+          "quantity": 1,
+          "unitPriceEtb": "3450.00",
+          "productNameEn": "Tailored Brown Fleece Joggers",
+          "productNameAm": "ቡናማ የጥራት ጆገር ሱሪ",
+          "size": "M",
+          "color": "Espresso Brown",
+          "sku": "UB-BJ-BRN-M"
+        }
+      ],
+      "payment": {
+        "id": "pay_1",
+        "orderId": "ord_sample_1",
+        "provider": "telebirr-demo",
+        "merchantOrderId": "UB26120001DEMO",
+        "status": "PAID",
+        "amountEtb": "3600.00",
+        "rawResponse": {
+          "demo": true,
+          "note": "Simulated Telebirr payment"
+        },
+        "createdAt": "2026-12-19T08:46:39.929Z",
+        "updatedAt": "2026-12-19T08:46:39.929Z"
+      },
+      "delivery": {
+        "id": "del_1",
+        "orderId": "ord_sample_1",
+        "staffId": "usr_delivery",
+        "staffName": "Yonas Alemu",
+        "address": "Bole Medhanialem, near Morning Star Mall",
+        "status": "DELIVERED",
+        "cashCollectedEtb": "0.00",
+        "notes": "Paid via Telebirr",
+        "updatedAt": "2026-12-20T08:46:39.929Z"
+      }
+    },
+    {
+      "id": "ord_sample_2",
+      "orderNumber": "UB26120002",
+      "trackingToken": "trk_demo_beta02",
+      "branchId": "br_piassa",
+      "deliveryZoneId": "dz_piassa",
+      "customerName": "Abebe Kebede",
+      "customerPhone": "+251912987654",
+      "shippingAddress": "Piassa, Churchill Ave, Apartment 4B",
+      "subtotalEtb": "2850.00",
+      "deliveryFeeEtb": "120.00",
+      "totalEtb": "2970.00",
+      "paymentMethod": "CASH_ON_DELIVERY",
+      "paymentStatus": "PENDING",
+      "status": "OUT_FOR_DELIVERY",
+      "notes": "Sample demo order — confirm cash on delivery",
+      "createdAt": "2026-12-20T08:46:39.929Z",
+      "updatedAt": "2026-12-21T08:46:39.928Z",
+      "items": [
+        {
+          "id": "oi_2",
+          "orderId": "ord_sample_2",
+          "variantId": "var_gs_l",
+          "quantity": 1,
+          "unitPriceEtb": "2850.00",
+          "productNameEn": "Sage Green Striped Button-Up Shirt",
+          "productNameAm": "አረንጓዴ መስመር ያለው ሸሚዝ",
+          "size": "L",
+          "color": "Sage Green",
+          "sku": "UB-GS-GRN-L"
+        }
+      ],
+      "delivery": {
+        "id": "del_2",
+        "orderId": "ord_sample_2",
+        "staffId": "usr_delivery",
+        "staffName": "Yonas Alemu",
+        "address": "Piassa, Churchill Ave, Apartment 4B",
+        "status": "OUT_FOR_DELIVERY",
+        "cashCollectedEtb": "0.00",
+        "notes": "Call customer 10 minutes before arrival",
+        "updatedAt": "2026-12-21T08:46:39.928Z"
+      }
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "log_a113e92e6ad2",
+      "userId": "usr_manager",
+      "action": "TELEGRAM_CHANNEL_IMPORT",
+      "entity": "integration",
+      "entityId": "Ultrabondaa",
+      "details": {
+        "photosDownloaded": 50,
+        "productsCreated": 18,
+        "skipped": 0
+      },
+      "createdAt": "2026-12-21T08:55:57.216Z"
+    },
+    {
+      "id": "log_076a9a159697",
+      "userId": null,
+      "action": "TELEBIRR_NOTIFY_VERIFIED",
+      "entity": "payment",
+      "entityId": "pay_853a86fef674",
+      "details": {
+        "merchantOrderId": "UBUB42799933531AE7",
+        "tradeStatus": "SUCCESS",
+        "orderId": "ord_7f38c1b5a3d3"
+      },
+      "createdAt": "2026-12-21T08:46:39.941Z"
+    },
+    {
+      "id": "log_4efb7cb91cc8",
+      "userId": null,
+      "action": "ORDER_CREATED",
+      "entity": "order",
+      "entityId": "ord_7f38c1b5a3d3",
+      "details": {
+        "orderNumber": "UB42799933",
+        "totalEtb": "3000.00",
+        "paymentMethod": "TELEBIRR"
+      },
+      "createdAt": "2026-12-21T08:46:39.933Z"
+    },
+    {
+      "id": "log_seed_1",
+      "userId": "usr_manager",
+      "action": "SEED_INITIALIZED",
+      "entity": "system",
+      "entityId": null,
+      "details": {
+        "demoMode": true,
+        "products": 2,
+        "branches": 2
+      },
+      "createdAt": "2026-12-21T08:46:39.928Z"
+    }
+  ]
+}

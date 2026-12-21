@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-burgundy: #6B0F2B;
+  --color-burgundy-dark: #4F0A1F;
+  --color-burgundy-light: #8A1C3E;
+  --color-cream: #F6F0E4;
+  --color-cream-soft: #FAF7F1;
+  --color-cream-deep: #EAE0CE;
+  --color-ink: #111111;
+  --color-ink-muted: #524B47;
+  --font-serif: var(--font-playfair), var(--font-noto-serif-ethiopic), Georgia, serif;
+  --font-sans: var(--font-inter), var(--font-noto-sans-ethiopic), system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #F6F0E4;
+  color: #111111;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #F6F0E4;
+  color: #111111;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-serif);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.ub-btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-burgundy px-6 py-3 text-sm font-medium tracking-wide text-cream transition-all duration-200 hover:bg-burgundy-dark active:scale-[0.98] disabled:opacity-50 disabled:cursor-not-allowed;
+}
+
+.ub-btn-outline {
+  @apply inline-flex items-center justify-center gap-2 rounded-full border border-ink/25 bg-transparent px-6 py-3 text-sm font-medium tracking-wide text-ink transition-all duration-200 hover:border-burgundy hover:text-burgundy active:scale-[0.98];
+}
+
+.ub-card {
+  @apply rounded-2xl border border-ink/10 bg-cream-soft;
+}
+
+.ub-input {
+  @apply w-full rounded-xl border border-ink/15 bg-white/80 px-4 py-2.5 text-sm text-ink placeholder:text-ink-muted/60 focus:border-burgundy focus:outline-none focus:ring-2 focus:ring-burgundy/15;
+}
