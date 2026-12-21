@@ -1,9 +1,11 @@
 import { NextRequest, NextResponse } from "next/server";
 import { getProducts, readDb } from "@/lib/demo-store";
+import { ensureFreshTelegramSync } from "@/lib/telegram-sync";
 import { ProductStatus } from "@/lib/types";
 
 export async function GET(req: NextRequest) {
   try {
+    await ensureFreshTelegramSync();
     const sp = req.nextUrl.searchParams;
     const statusParam = (sp.get("status") || "PUBLISHED") as ProductStatus | "ALL";
     const maxPriceRaw = sp.get("maxPrice");

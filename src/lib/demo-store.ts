@@ -49,7 +49,9 @@ const BUNDLED_DATA_DIR = path.join(process.cwd(), ".data");
 const BUNDLED_DB_FILE = path.join(BUNDLED_DATA_DIR, "ultra-bonda-db.json");
 const IS_SERVERLESS = Boolean(process.env.VERCEL || process.env.AWS_LAMBDA_FUNCTION_NAME);
 const RUNTIME_DATA_DIR = IS_SERVERLESS ? path.join(os.tmpdir(), "ultra-bonda-data") : BUNDLED_DATA_DIR;
-const DB_FILE = path.join(RUNTIME_DATA_DIR, "ultra-bonda-db.json");
+const DB_FILE = process.env.VITEST
+  ? path.join(os.tmpdir(), "ultra-bonda-vitest-db.json")
+  : path.join(RUNTIME_DATA_DIR, "ultra-bonda-db.json");
 
 const globalForDb = globalThis as unknown as { __ubDbCache?: DatabaseState };
 

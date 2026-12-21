@@ -9,7 +9,9 @@ import {
 } from "@/lib/demo-store";
 import { signTelebirrPayload } from "@/lib/telebirr";
 
-const DB_FILE = path.join(process.cwd(), ".data", "ultra-bonda-db.json");
+import os from "os";
+
+const DB_FILE = path.join(os.tmpdir(), "ultra-bonda-vitest-db.json");
 
 describe("Order concurrency & Telebirr webhook idempotency", () => {
   beforeEach(async () => {

@@ -151,7 +151,7 @@ export function AiStudioPanel({
       }
       setMessage({
         type: "ok",
-        text: `Synced @${data.channel}: downloaded ${data.photosDownloaded} photos, created ${data.createdProducts} new drafts (${data.skippedDuplicates} duplicates skipped).`,
+        text: `Synced @${data.channel}: downloaded ${data.photosDownloaded} new photos, created ${data.createdProducts} products (${data.skippedDuplicates} already synced). Auto-sync checks @${data.channel} automatically whenever the storefront loads.`,
       });
       onPublished();
     } catch {
@@ -249,7 +249,16 @@ export function AiStudioPanel({
               1. Upload Garment Photos
             </h2>
             <p className="text-xs text-ink-muted mt-0.5">
-              JPEG, PNG, WebP, or HEIC (up to 15 MB). Tag each photo front, back, side, or detail.
+              JPEG, PNG, WebP, or HEIC (up to 15 MB). Auto-sync for{" "}
+              <a
+                href="https://t.me/Ultrabondaa"
+                target="_blank"
+                rel="noreferrer"
+                className="text-burgundy underline"
+              >
+                @Ultrabondaa
+              </a>{" "}
+              is active (new channel posts appear automatically).
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-2">

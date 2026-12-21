@@ -7,6 +7,10 @@ import {
   signTelebirrPayload,
   verifyTelebirrSignature,
 } from "@/lib/telebirr";
+import {
+  extractExplicitPriceEtb,
+  extractTelegramMetadata,
+} from "@/lib/telegram";
 
 describe("Exact decimal ETB pricing", () => {
   it("computes totals accurately without floating-point errors", () => {
@@ -94,5 +98,27 @@ describe("Telebirr payment signatures & merchant order IDs", () => {
         secret
       )
     ).toBe(false);
+  });
+});
+
+describe("Telegram @Ultrabondaa caption parser", () => {
+  it("parses price, size, branch location, and sold-out markers accurately", () => {
+    const caption =
+      "Size&nbsp; :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; XL\nprice :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1500\nLocation:  መገናኛ\nInbox :&nbsp;&nbsp; @Nagayta";
+    expect(extractExplicitPriceEtb(caption)).toBe("1500.00");
+    const meta = extractTelegramMetadata(caption);
+    expect(meta.priceEtb).toBe("1500.00");
+    expect(meta.sizes).toEqual(["XL"]);
+    expect(meta.branchId).toBe("br_megenagna");
+    expect(meta.soldOut).toBe(false);
+  });
+
+  it("detects sold-out Ethiopian Amharic/English marker and birr suffix", () => {
+    const caption = "Tailored Linen Shirt\nPrice 2,850 Birr\nLocation: Piassa\n❌Soldout/ተሽጧል";
+    const meta = extractTelegramMetadata(caption);
+    expect(meta.title).toBe("Tailored Linen Shirt");
+    expect(meta.priceEtb).toBe("2850.00");
+    expect(meta.branchId).toBe("br_piassa");
+    expect(meta.soldOut).toBe(true);
   });
 });
