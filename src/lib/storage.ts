@@ -1,4 +1,5 @@
 import fs from "fs/promises";
+import os from "os";
 import path from "path";
 
 /**
@@ -8,8 +9,8 @@ import path from "path";
  * - models/      (GLB 3D files — public after publishing)
  * - videos/      (MP4 360° videos & poster images — public after publishing)
  *
- * Uses local filesystem under ./data/uploads when S3 credentials are absent,
- * and documents the S3/R2 adapter interface for production.
+ * Uses local filesystem under public/uploads (or /tmp on serverless platforms
+ * like Vercel) when S3 credentials are absent.
  */
 
 export type StorageFolder = "originals" | "processed" | "models" | "videos";
@@ -23,6 +24,8 @@ const ALLOWED_IMAGE_MIME = new Set([
 ]);
 
 export const MAX_UPLOAD_BYTES = 15 * 1024 * 1024; // 15 MB
+
+const IS_SERVERLESS = Boolean(process.env.VERCEL || process.env.AWS_LAMBDA_FUNCTION_NAME);
 
 export function isS3Configured(): boolean {
   return Boolean(
@@ -62,22 +65,39 @@ export async function saveLocalUpload(
   storageKey: string,
   data: Buffer
 ): Promise<{ storageKey: string; publicUrl: string }> {
-  const publicBase = path.join(process.cwd(), "public", "uploads");
-  const fullPath = path.join(publicBase, storageKey);
-  await fs.mkdir(path.dirname(fullPath), { recursive: true });
-  await fs.writeFile(fullPath, data);
+  const normalizedKey = storageKey.replace(/\\/g, "/");
+  if (!IS_SERVERLESS) {
+    const publicBase = path.join(process.cwd(), "public", "uploads");
+    const fullPath = path.join(publicBase, storageKey);
+    await fs.mkdir(path.dirname(fullPath), { recursive: true });
+    await fs.writeFile(fullPath, data);
+    return {
+      storageKey,
+      publicUrl: `/uploads/${normalizedKey}`,
+    };
+  }
+
+  const tmpBase = path.join(os.tmpdir(), "ultra-bonda-uploads");
+  const tmpPath = path.join(tmpBase, storageKey);
+  await fs.mkdir(path.dirname(tmpPath), { recursive: true });
+  await fs.writeFile(tmpPath, data);
   return {
     storageKey,
-    publicUrl: `/uploads/${storageKey.replace(/\\/g, "/")}`,
+    publicUrl: `/api/uploads/${normalizedKey}`,
   };
 }
 
 export async function readLocalUpload(storageKey: string): Promise<Buffer | null> {
-  try {
-    const publicBase = path.join(process.cwd(), "public", "uploads");
-    const fullPath = path.join(publicBase, storageKey);
-    return await fs.readFile(fullPath);
-  } catch {
-    return null;
+  const candidates = [
+    path.join(process.cwd(), "public", "uploads", storageKey),
+    path.join(os.tmpdir(), "ultra-bonda-uploads", storageKey),
+  ];
+  for (const fullPath of candidates) {
+    try {
+      return await fs.readFile(fullPath);
+    } catch {
+      // try next location
+    }
   }
+  return null;
 }

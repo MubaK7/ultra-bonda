@@ -1,5 +1,4 @@
-import fs from "fs/promises";
-import path from "path";
+import { saveLocalUpload } from "./storage";
 
 export interface TelegramPostPhoto {
   postId: number;
@@ -184,16 +183,13 @@ export async function downloadTelegramPhoto(
     const ext = (res.headers.get("content-type") || "").includes("png") ? "png" : "jpg";
     const filename = `${channel.toLowerCase()}-${photo.postId}-${photo.photoIndex}.${ext}`;
     const storageKey = `originals/telegram/${filename}`;
-    const fullPath = path.join(process.cwd(), "public", "uploads", storageKey);
-
-    await fs.mkdir(path.dirname(fullPath), { recursive: true });
-    await fs.writeFile(fullPath, buffer);
+    const saved = await saveLocalUpload(storageKey, buffer);
 
     return {
       postId: photo.postId,
       photoIndex: photo.photoIndex,
-      localUrl: `/uploads/${storageKey.replace(/\\/g, "/")}`,
-      storageKey,
+      localUrl: saved.publicUrl,
+      storageKey: saved.storageKey,
       sizeBytes: buffer.length,
       caption: photo.caption,
       parsedPriceEtb: photo.parsedPriceEtb,

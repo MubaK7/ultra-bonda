@@ -43,8 +43,15 @@ export interface DatabaseState {
   auditLogs: AuditLogRecord[];
 }
 
-const DATA_DIR = path.join(process.cwd(), ".data");
-const DB_FILE = path.join(DATA_DIR, "ultra-bonda-db.json");
+import os from "os";
+
+const BUNDLED_DATA_DIR = path.join(process.cwd(), ".data");
+const BUNDLED_DB_FILE = path.join(BUNDLED_DATA_DIR, "ultra-bonda-db.json");
+const IS_SERVERLESS = Boolean(process.env.VERCEL || process.env.AWS_LAMBDA_FUNCTION_NAME);
+const RUNTIME_DATA_DIR = IS_SERVERLESS ? path.join(os.tmpdir(), "ultra-bonda-data") : BUNDLED_DATA_DIR;
+const DB_FILE = path.join(RUNTIME_DATA_DIR, "ultra-bonda-db.json");
+
+const globalForDb = globalThis as unknown as { __ubDbCache?: DatabaseState };
 
 function nowIso() {
   return new Date().toISOString();
@@ -493,20 +500,47 @@ export function buildSeedState(): DatabaseState {
 let writeQueue: Promise<unknown> = Promise.resolve();
 
 async function ensureDbLoaded(): Promise<DatabaseState> {
+  if (IS_SERVERLESS && globalForDb.__ubDbCache) {
+    return globalForDb.__ubDbCache;
+  }
+
   try {
     const raw = await fs.readFile(DB_FILE, "utf8");
-    return JSON.parse(raw) as DatabaseState;
+    const parsed = JSON.parse(raw) as DatabaseState;
+    globalForDb.__ubDbCache = parsed;
+    return parsed;
   } catch {
-    const seeded = buildSeedState();
-    await fs.mkdir(DATA_DIR, { recursive: true });
-    await fs.writeFile(DB_FILE, JSON.stringify(seeded, null, 2), "utf8");
-    return seeded;
+    let initial: DatabaseState;
+    if (IS_SERVERLESS) {
+      try {
+        const bundledRaw = await fs.readFile(BUNDLED_DB_FILE, "utf8");
+        initial = JSON.parse(bundledRaw) as DatabaseState;
+      } catch {
+        initial = buildSeedState();
+      }
+    } else {
+      initial = buildSeedState();
+    }
+
+    globalForDb.__ubDbCache = initial;
+    try {
+      await fs.mkdir(RUNTIME_DATA_DIR, { recursive: true });
+      await fs.writeFile(DB_FILE, JSON.stringify(initial, null, 2), "utf8");
+    } catch {
+      // Fall back to in-memory cache if filesystem is strictly read-only
+    }
+    return initial;
   }
 }
 
 async function saveDb(state: DatabaseState): Promise<void> {
-  await fs.mkdir(DATA_DIR, { recursive: true });
-  await fs.writeFile(DB_FILE, JSON.stringify(state, null, 2), "utf8");
+  globalForDb.__ubDbCache = state;
+  try {
+    await fs.mkdir(RUNTIME_DATA_DIR, { recursive: true });
+    await fs.writeFile(DB_FILE, JSON.stringify(state, null, 2), "utf8");
+  } catch {
+    // Keep state in warm lambda cache if disk is read-only
+  }
 }
 
 /**
